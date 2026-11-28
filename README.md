@@ -16,6 +16,7 @@ Compared to his custom firmware, this firmware adds:
 - **AdGuardHome** (ads and malware blocking at DNS level, with a web UI)
 - **CrowdSec firewall bouncer** (IP reputation blocking). banip is no longer in the image: it was retired in favour of CrowdSec plus the hand-written WAN flood limits
 - **Custom Attended Sysupgrade** (install custom firmware from GitHub)
+- **Argon LuCI theme** (vendored under `files/` and set as the default web UI: theme assets, ucode templates and the rpcd branding helpers ship in the image, so nothing has to be installed after flashing)
 
 And also:
 - **REMOVED:** samba, usb storage, prometheus-node-exporter and probably more stuff I forgot to mention. (upstream also removes odhcp, upnp, iptables and avahi — this fork keeps them.)
